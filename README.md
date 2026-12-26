@@ -23,6 +23,11 @@ Jsem **Troxx**, webový vývojář s vášní pro technologie. Vytvářím čist
 
 ## 🛠 Projekty
 
+### 🎯 **Skinify**
+CS2 tržiště s escrow a 0 % poplatkem pro kupující.
+
+[skinify.gg](https://skinify.gg)
+
 ### 🚗 **ATX Slots**
 Projekt pro herního streamera. Obsahuje web pro zobrazení aktuálního stavu hry a streamování.  
 - **Technologie:** React, Node.js, CSS, SQLi
